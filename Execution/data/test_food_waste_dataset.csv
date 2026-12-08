@@ -1,0 +1,21 @@
+Date,City,Hotel,Food,Meal,Area,Prepared_kg,Consumed_kg,Waste_kg,Unit_Price,Cost_Loss,Number_of_People
+2026-09-01,Hyderabad,Hotel A,Rice,Lunch,Dining Hall,100,78,22,80,1760,180
+2026-09-01,Hyderabad,Hotel A,Biryani,Dinner,Dining Hall,120,96,24,180,4320,200
+2026-09-02,Hyderabad,Hotel B,Chapati,Breakfast,Dining Hall,60,48,12,40,480,150
+2026-09-02,Hyderabad,Hotel B,Dal,Lunch,Kitchen,75,61,14,90,1260,170
+2026-09-03,Bengaluru,Hotel D,Rice,Lunch,Dining Hall,95,76,19,85,1615,175
+2026-09-03,Bengaluru,Hotel D,Vegetable Curry,Dinner,Serving Area,70,58,12,100,1200,160
+2026-09-04,Bengaluru,Hotel E,Sambar,Breakfast,Dining Hall,55,46,9,70,630,140
+2026-09-04,Bengaluru,Hotel E,Curd Rice,Lunch,Dining Hall,65,52,13,75,975,155
+2026-09-05,Chennai,Hotel F,Rice,Dinner,Dining Hall,90,72,18,78,1404,165
+2026-09-05,Chennai,Hotel F,Biryani,Lunch,Serving Area,110,87,23,175,4025,190
+2026-09-06,Chennai,Hotel G,Chapati,Breakfast,Dining Hall,58,49,9,42,378,145
+2026-09-06,Chennai,Hotel G,Dal,Dinner,Kitchen,72,59,13,88,1144,160
+2026-09-07,Pune,Hotel H,Rice,Lunch,Dining Hall,85,70,15,82,1230,160
+2026-09-07,Pune,Hotel H,Vegetable Curry,Dinner,Serving Area,68,55,13,105,1365,150
+2026-09-08,Pune,Hotel I,Sambar,Breakfast,Dining Hall,52,43,9,68,612,135
+2026-09-08,Pune,Hotel I,Curd Rice,Lunch,Dining Hall,62,51,11,76,836,148
+2026-09-09,Hyderabad,Hotel C,Biryani,Lunch,Dining Hall,125,99,26,185,4810,215
+2026-09-09,Hyderabad,Hotel C,Rice,Dinner,Kitchen,105,86,19,82,1558,185
+2026-09-10,Bengaluru,Hotel D,Dal,Lunch,Dining Hall,80,67,13,92,1196,180
+2026-09-10,Bengaluru,Hotel E,Chapati,Dinner,Serving Area,72,61,11,43,473,165
